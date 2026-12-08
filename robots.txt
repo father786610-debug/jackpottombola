@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://father786610-debug.github.io/jackpottombola/sitemap.xml
